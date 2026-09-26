@@ -1,0 +1,22 @@
+{
+  "name": "Roxys’Nails",
+  "short_name": "Roxys’Nails",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/roxys-nails/",
+  "scope": "/roxys-nails/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/roxys-nails/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/roxys-nails/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
